@@ -1,0 +1,14 @@
+# Secure CDMA Blockchain Network - full requirements
+#
+# Research package (unchanged from secure_cdma_blockchain_network/requirements.txt)
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+cryptography>=42.0
+flask>=3.0
+
+# Dashboard layer
+streamlit>=1.40
+plotly>=5.22
+pandas>=2.2
+networkx>=3.2
